@@ -23,6 +23,19 @@ function Division(){
   setClickCount(clickCount+1)
 }
   return (
+    // <div className="container">
+      
+    //  {ProductList.map((item) =>(
+//       <Product 
+//       key={item.id}
+//       imageUrl={item.imageUrl}
+//       productName={item.productName} 
+//       price={item.price}
+//       stockStatus={item.stockStatus}
+//       />
+//     ))}
+//     </div>
+//   )
     <div className="container">
       <h1>{count}</h1>
       <div>
